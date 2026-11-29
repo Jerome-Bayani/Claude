@@ -1,0 +1,5 @@
+# Never commit raw chat exports
+*.zip
+conversations.json
+exports/
+__pycache__/

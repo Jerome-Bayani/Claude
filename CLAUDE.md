@@ -35,7 +35,8 @@ Before saving any file, check it for em dashes and remove them.
 | `systems/` | Tool stack, automations, workflows, delegation. |
 | `prompts/` | Reusable prompts that work. Save the good ones here. |
 | `templates/` | Captions, scripts, emails, briefs, proposals. Fill-in-the-blank assets. |
-| `ops/` | Dashboard, weekly review, pipeline. The control center. |
+| `ops/` | Dashboard, weekly review, pipeline, master thread registry. The control center. |
+| `catalog/` | Raw thread scans from each device. Built by `systems/thread-catalog/`. |
 
 ## Commands Jerome can say
 
@@ -48,6 +49,8 @@ When Jerome says one of these, do the matching job without asking a bunch of que
 - **"weekly review"**: run `ops/WEEKLY-REVIEW.md` and update the dashboard.
 - **"write an SOP for [task]"**: create it in `services/` using `templates/SOP-TEMPLATE.md`.
 - **"save this prompt"**: add it to `prompts/` with a clear name and when to use it.
+- **"file this thread"**: take a pasted handoff card and add it to `ops/THREADS.md`.
+- **"update threads"**: read `catalog/*.md` plus handoff cards in the inbox, group by project, flag duplicates, update `ops/THREADS.md`, and show only the threads that need a decision.
 - **"draft [content] for [client]"**: read that client's `BRAND.md` first, then write.
 
 ## Working rules for Claude

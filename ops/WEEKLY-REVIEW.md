@@ -5,6 +5,7 @@ Run every Friday. Takes 20 minutes. Tell Claude "weekly review" and it will walk
 ## 1. Clear the decks
 - Sort `00-inbox/INBOX.md`
 - Check email and DMs for anything that never got logged
+- Rescan threads on each device and say "update threads" (see `systems/thread-catalog/README.md`)
 
 ## 2. Clients
 For each active client:
